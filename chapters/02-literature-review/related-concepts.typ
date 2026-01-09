@@ -5,6 +5,32 @@
 
 This section establishes the conceptual foundations underlying the analytical framework, situating unsupervised machine learning and co-resistance analysis within antimicrobial resistance (AMR) surveillance.
 
+=== Pattern Recognition in Machine Learning
+
+Pattern recognition constitutes a fundamental discipline within machine learning, encompassing the automatic discovery of regularities in data through computational algorithms @jain2000statistical. The field addresses the problem of classifying objects into categories based on observed features, employing both statistical and structural approaches to extract meaningful patterns from complex datasets @duda2001pattern.
+
+Statistical pattern recognition, the predominant paradigm in biomedical applications, operates through three interconnected stages: feature extraction, which identifies discriminative characteristics from raw data; dimensionality reduction, which projects high-dimensional feature spaces onto lower-dimensional representations while preserving essential structure; and classification or clustering, which assigns observations to discrete categories @jain2000statistical. This framework directly informs the analytical pipeline employed in AMR phenotype analysis, where resistance profiles across multiple antibiotics constitute the feature space, and the objective is to discover coherent groupings that reflect underlying biological mechanisms.
+
+=== Antibiotic Resistance Mechanisms
+
+Antibiotic resistance represents a critical global health challenge arising from the evolutionary adaptation of bacteria to selective pressures imposed by antimicrobial agents @davies2010origins. The origins of resistance predate modern antibiotic use, with resistance genes existing in environmental bacteria for millennia; however, the widespread clinical deployment of antibiotics has dramatically accelerated the selection and dissemination of these genetic determinants @davies2010origins.
+
+Bacteria employ four principal biochemical mechanisms to evade antibiotic action: enzymatic modification or degradation of the antibiotic molecule, alteration of the drug target site, reduction of intracellular drug accumulation through decreased permeability or active efflux, and bypass of the inhibited metabolic pathway @blair2014mechanisms. These mechanisms may be intrinsic to certain bacterial species or acquired through horizontal gene transfer of mobile genetic elements including plasmids, transposons, and integrons. The clustering-based approach employed in this study captures the phenotypic manifestations of these underlying mechanisms, grouping isolates that share similar resistance profiles regardless of the specific genetic determinants responsible.
+
+=== Target Bacterial Pathogens
+
+This study focuses on four clinically significant bacterial species commonly isolated from the water-fish-human nexus: _Escherichia coli_, _Salmonella_ spp., _Shigella_ spp., and _Vibrio cholerae_. These organisms share epidemiological significance as waterborne and foodborne pathogens capable of causing substantial morbidity and mortality worldwide.
+
+_Escherichia coli_ encompasses multiple pathotypes with distinct virulence mechanisms, including enterotoxigenic (ETEC), enteropathogenic (EPEC), enterohemorrhagic (EHEC), enteroinvasive (EIEC), and enteroaggregative (EAEC) variants @croxen2013ecoli. While many E. coli strains constitute harmless commensals of the intestinal microbiota, pathogenic variants cause syndromes ranging from watery diarrhea to hemorrhagic colitis and hemolytic uremic syndrome. _Salmonella_ and _Shigella_ spp., closely related Enterobacteriaceae, cause salmonellosis and shigellosis respectively, with transmission occurring through contaminated food and water. _Vibrio cholerae_, the etiological agent of cholera, represents a critical waterborne pathogen with increasing global emergence linked to climate change and aquatic environmental reservoirs @vezzulli2020vibrio.
+
+The selection of these four species reflects their representation in the INOHAC dataset and their collective importance in One Health surveillance frameworks addressing the interconnection of human, animal, and environmental health.
+
+=== The Water-Fish-Human Nexus
+
+The water-fish-human nexus represents a conceptual framework for understanding the interconnected pathways through which antimicrobial resistance emerges and disseminates across environmental, aquatic animal, and human health domains @reverter2020aquaculture. This framework recognizes that water bodies serve as reservoirs for antibiotic-resistant bacteria, with aquaculture systems functioning as critical amplification sites where antimicrobial use, high animal density, and environmental discharge converge to accelerate resistance evolution.
+
+Reverter et al. demonstrated significant correlations between aquaculture Multiple Antibiotic Resistance (MAR) indices and human clinical bacteria MAR indices across countries, establishing an empirical link between environmental AMR and human health outcomes @reverter2020aquaculture. The study further revealed that countries most vulnerable to climate change face proportionally higher AMR burdens, as warming temperatures enhance bacterial growth rates, antibiotic degradation, and horizontal gene transfer efficiency. This nexus perspective directly informs the present study's sampling strategy and analytical framework, which examines resistance patterns in bacteria isolated from water sources, fish, and human clinical samples within the same geographic regions.
+
 === Unsupervised Learning for Biological Pattern Discovery
 
 The fundamental challenge in environmental AMR surveillance lies in the absence of predefined phenotype labels. Unlike clinical settings where treatment outcomes may provide ground truth for supervised learning, environmental isolates from the water-fish-human nexus lack such annotations @reverter2020aquaculture. This constraint necessitates unsupervised approaches that discover structure directly from data without labeled examples @hastie2017elements.
